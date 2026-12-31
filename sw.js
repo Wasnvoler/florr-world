@@ -1,5 +1,5 @@
 /* Install only the actual matching document. Keep older game caches on any failure. */
-const digest='8eede1bd1d0fd349c1959640bd27d3c754e58d0c09e1f398a842f04bb0cba605';
+const digest='79a0d121e820129c283cb2d7682a8700af39b49368ef4f4170bc9fbaaf9aef56';
 const home=new URL('./',self.location);
 const prefix='fw107-p2p-'+encodeURIComponent(home.pathname)+'-';
 const cacheName=prefix+digest.slice(0,20);

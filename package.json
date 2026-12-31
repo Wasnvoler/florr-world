@@ -1,0 +1,9 @@
+{
+  "name": "florrio-world-cloud",
+  "version": "1.0.7",
+  "private": true,
+  "description": "A single authoritative Florrio World game process",
+  "engines": { "node": "24.x" },
+  "scripts": { "start": "node server.cjs" },
+  "dependencies": { "ws": "8.23.4", "pg": "8.16.3" }
+}
